@@ -336,22 +336,38 @@
             }
         },
         {
-
-                    "type": "Feature",
-                    "properties": {
-                        "Name": "Stockholm University: Freestanding Courses in Geomatics MSc",
-                        "ExperienceType": "Education",
-                        "Description": "GE7089 - Geographic Analysis and Visualization in GIS, GE7090 - Advanced Remote Sensing",
-                        "Year": "2026",
-                        "YearTruncated": 2026
-                    },
-                    "geometry": {
-                        "coordinates": [
-                            18.05718179640519,
-                            59.365469160661064
-                        ],
-                        "type": "Point"
-                    }
-                }
-            ]
+            "type": "Feature",
+            "properties": {
+                "Name": "Stockholm University: Freestanding Courses in Geomatics MSc",
+                "ExperienceType": "Education",
+                "Description": "GE7089 - Geographic Analysis and Visualization in GIS, GE7090 - Advanced Remote Sensing",
+                "Year": "2026",
+                "YearTruncated": 2026
+            },
+            "geometry": {
+                "coordinates": [
+                    18.05718179640519,
+                    59.365469160661064
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Name": "University College London",
+                "ExperienceType": "Education",
+                "Description": "MSc: Remote Sensing and Environmental Mapping",
+                "Year": "2026-2027",
+                "YearTruncated": 2026
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.1345735,
+                    51.5245518
+                ]
+            }
         }
+    ]
+}
