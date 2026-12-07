@@ -145,9 +145,9 @@ toggleHeatmap.addEventListener('change', (e) => {
 document.getElementById('reset-extent-btn').addEventListener('click', function () {
 //     // Back to the first coordinate.
     map.flyTo({
-        zoom: 2.8,
-        center: [-67,
-          53],
+        zoom: 2.6,
+        center: [-45,
+          70],
     });
     });
 
