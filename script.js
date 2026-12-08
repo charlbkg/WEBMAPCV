@@ -5,7 +5,7 @@ const map = new mapboxgl.Map({
   center: [-71.09647636158911,
     42.386864529111335], // starting position [lng, lat]
   zoom: 16, // starting zoom
-  pitch: 50,
+  pitch: 30,
 });
 // Add zoom and rotation controls, position controls
 map.addControl(new mapboxgl.NavigationControl(), 'bottom-left');
